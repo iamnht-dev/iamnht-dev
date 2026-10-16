@@ -55,6 +55,7 @@ Currently preparing for:
 * 🔜 **Project 02** - Coming soon.
 * 🔜 **Project 03** - Coming soon.
 * 🔜 **Project 04** - Coming soon.
+* 🔜 **Project 05** - Coming soon.
 
 > Learning cloud by building, experimenting, and understanding why each AWS service is used.
 
