@@ -49,7 +49,7 @@ Currently preparing for:
 
 `Cloud Concepts` `IAM` `EC2` `S3` `VPC` `RDS` `Lambda` `CloudWatch` `Security` `Pricing & Billing` `Shared Responsibility Model`
 
-### 🚀 AWS First Cloud Journey
+### 🚀 AWS First Cloud AI Journey
 
 * ☁️ [**Snaptics**](https://github.com/DatNguyenSE/Snaptics-API) - AI-assisted income and expense tracking web application. I worked as a **Backend Developer**, implementing core business logic, designing the database, building RESTful APIs, and integrating cloud services on AWS.
 * 🔜 **Project 02** - Coming soon.
