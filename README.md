@@ -41,11 +41,15 @@
 
 I'm currently strengthening my AWS knowledge through structured learning, hands-on labs, and practical cloud projects.
 
-### AWS Certified Cloud Practitioner
+### 🏅 AWS Certified Cloud Practitioner
 
-Currently preparing for:
+Earned the **AWS Certified Cloud Practitioner (CLF-C02)** certification in **December 2026**.
 
-**AWS Certified Cloud Practitioner — CLF-C02**
+<a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">
+  <img src="./assets/aws-certified-cloud-practitioner.png" width="160" alt="AWS Certified Cloud Practitioner — verify on Credly" />
+</a>
+
+[View my verified credential on Credly](https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url)
 
 `Cloud Concepts` `IAM` `EC2` `S3` `VPC` `RDS` `Lambda` `CloudWatch` `Security` `Pricing & Billing` `Shared Responsibility Model`
 
@@ -75,7 +79,7 @@ Currently preparing for:
 
 ## 📖 Currently Learning
 
-* ☁️ AWS Certified Cloud Practitioner
+* ☁️ AWS hands-on labs & cloud architecture
 * 🟢 ASP.NET Core & Entity Framework
 * 🏗️ Software Architecture & System Design
 * 🔄 CI/CD Pipelines
