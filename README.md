@@ -113,7 +113,9 @@ Earned the **AWS Certified Cloud Practitioner (CLF-C02)** certification in **Dec
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/nguyenhungthai/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="./aws-certified-cloud-practitioner.png"
+     width="160"
+     alt="AWS Certified Cloud Practitioner" />
   </a>
   <br/><br/>
   <b>Backend Developer • FPT University • AWS Cloud Learner</b>
