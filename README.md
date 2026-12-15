@@ -37,18 +37,6 @@
 
 ---
 
-## 🏅 Certifications
-
-<div align="center">
-  <a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">
-    <img src="./aws-certified-cloud-practitioner.png" width="180" alt="AWS Certified Cloud Practitioner" />
-  </a>
-  <h3>AWS Certified Cloud Practitioner</h3>
-  <p>Amazon Web Services · CLF-C02 · Earned December 2026</p>
-  <a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">Verify on Credly ↗</a>
-</div>
-
----
 ## ☁️ AWS Cloud Journey
 
 I'm currently strengthening my AWS knowledge through structured learning, hands-on labs, and practical cloud projects.
@@ -121,4 +109,17 @@ I'm currently strengthening my AWS knowledge through structured learning, hands-
   <b>Backend Developer • FPT University • AWS Cloud Learner</b>
   <br/>
   <i>Learning • Building • Improving</i>
+</div>
+
+---
+
+## 🏅 Certifications
+
+<div align="center">
+  <a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">
+    <img src="./aws-certified-cloud-practitioner.png" width="180" alt="AWS Certified Cloud Practitioner" />
+  </a>
+  <h3>AWS Certified Cloud Practitioner</h3>
+  <p>Amazon Web Services · CLF-C02 · Earned December 2026</p>
+  <a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">Verify on Credly ↗</a>
 </div>
