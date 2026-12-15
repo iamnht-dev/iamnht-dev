@@ -37,19 +37,21 @@
 
 ---
 
+## 🏅 Certifications
+
+<div align="center">
+  <a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">
+    <img src="./aws-certified-cloud-practitioner.png" width="180" alt="AWS Certified Cloud Practitioner" />
+  </a>
+  <h3>AWS Certified Cloud Practitioner</h3>
+  <p>Amazon Web Services · CLF-C02 · Earned December 2026</p>
+  <a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">Verify on Credly ↗</a>
+</div>
+
+---
 ## ☁️ AWS Cloud Journey
 
 I'm currently strengthening my AWS knowledge through structured learning, hands-on labs, and practical cloud projects.
-
-### 🏅 AWS Certified Cloud Practitioner
-
-Earned the **AWS Certified Cloud Practitioner (CLF-C02)** certification in **December 2026**.
-
-<a href="https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url">
-  <img src="./assets/aws-certified-cloud-practitioner.png" width="160" alt="AWS Certified Cloud Practitioner — verify on Credly" />
-</a>
-
-[View my verified credential on Credly](https://www.credly.com/badges/1e6c71a0-b58c-485b-9cc7-8ddecb125c98/public_url)
 
 `Cloud Concepts` `IAM` `EC2` `S3` `VPC` `RDS` `Lambda` `CloudWatch` `Security` `Pricing & Billing` `Shared Responsibility Model`
 
@@ -113,9 +115,7 @@ Earned the **AWS Certified Cloud Practitioner (CLF-C02)** certification in **Dec
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/nguyenhungthai/">
-    <img src="./aws-certified-cloud-practitioner.png"
-     width="160"
-     alt="AWS Certified Cloud Practitioner" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <br/><br/>
   <b>Backend Developer • FPT University • AWS Cloud Learner</b>
